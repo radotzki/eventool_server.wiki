@@ -22,6 +22,6 @@
 *   	**Permission:** Producer, Promoter (Production dependency).
 
 ### `  	GET    /api/v1/clients/search`
-*   	**Description:** Search a client by name or phone number
+*   	**Description:** Search a client by name or phone number.
                     <br> Requires: search_param. 
 *   	**Permission:** Producer, Promoter, Cashier (Production dependency).
