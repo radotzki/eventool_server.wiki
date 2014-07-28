@@ -14,7 +14,7 @@
 
 ### `  	PUT    /api/v1/users/:id`
 *   	**Description:** Update a user. 
-                     <br>Optionals: first_name, last_name, email, password, role, phone_number.
+                     <br>Optionals: first_name, last_name, email, password, phone_number.
 *   	**Permission:** Producer (Production dependency).
                     <br>Promoter and Cashier can only update themself.
 
