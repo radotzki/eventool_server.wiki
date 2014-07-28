@@ -12,7 +12,7 @@
 *   	**Permission:** Producer, Promoter, Cashier (Production dependency).
 
 ### `  	PUT    /api/v1/events/:id`
-*   	**Description:** Update a event. 
+*   	**Description:** Update an event. 
                      <br>Optionals: name, when.
 *   	**Permission:** Producer (Production dependency).
 
@@ -21,5 +21,5 @@
 *   	**Permission:** Producer (Production dependency).
 
 ### `  	GET    /api/v1/events/:id/tickets`
-*   	**Description:** Returns all ticket for specific event. 
+*   	**Description:** Returns all tickets for specific event. 
 *   	**Permission:** Producer, Promoter, Cashier (Production dependency).
