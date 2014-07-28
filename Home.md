@@ -17,3 +17,6 @@
 * [Client Friendship](https://github.com/radotzki/eventool/wiki/API:-Client-Friendship)
 * [Event Price](https://github.com/radotzki/eventool/wiki/API:-Event-Price)
 * [Client Ticket](https://github.com/radotzki/eventool/wiki/API:-Client-Ticket)
+
+## DB Tables:
+* [Tables] (https://github.com/radotzki/eventool/wiki/DB-Scema)
