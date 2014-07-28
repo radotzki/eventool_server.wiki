@@ -5,7 +5,7 @@
 ### `  	POST   /api/v1/clients`
 *   	**Description:** Create a new client under logged in user's production. 
                     <br> Requires: first_name, last_name, gender. 
-                    <br> Optionals: phone_number, birthdate, city
+                    <br> Optionals: phone_number, birthdate, city.
 *   	**Permission:** Producer, Promoter (Production dependency).
 
 ### `  	GET    /api/v1/clients/:id`
