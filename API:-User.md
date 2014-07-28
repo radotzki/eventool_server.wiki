@@ -4,6 +4,7 @@ GET    /api/v1/users
 *   	**Description:** Return all users from logged in user's production.
 *   	**Permission:** Producer, Promoter, Cashier (Production dependency).
 
+
 ```  	
 POST   /api/v1/users
 ```
