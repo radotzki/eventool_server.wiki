@@ -1,69 +1,21 @@
-<table style="width:300px">
-<tr>
-  <th>Resource</th>
-  <th>Description</th> 
-  <th>Permission</th>
-</tr>
+### `  	GET /api/v1/productions`
+*   	**Description:** Returns all productions.
+*   	**Permission:** Producer, Promoter, Cashier.
 
-<tr>
-  <td>
-  	GET /api/v1/productions
-  </td>
-  <td>
-  	Returns all productions
-  </td> 
-  <td>
-  	Producer, Promoter, Cashier
-  </td>
-</tr>
+### `  	POST /api/v1/productions`
+*   	**Description:** Create a new production.
+                    <br> Requires: name. 
+*   	**Permission:** Producer.
 
-<tr>
-  <td>
-  	POST /api/v1/productions
-  </td>
-  <td>
-  	Create a new production. Requires: name
-  </td> 
-  <td>
-  	Producer
-  </td>
-</tr>
+### `  	GET    /api/v1/productions/:id`
+*   	**Description:** Returns a specific production.
+*   	**Permission:** Producer, Promoter, Cashier.
 
-<tr>
-  <td>
-  	GET    /api/v1/productions/:id
-  </td>
-  <td>
-  	Returns specific production
-  </td> 
-  <td>
-  	Producer, Promoter, Cashier
-  </td>
-</tr>
+### `  	PUT /api/v1/productions/:id`
+*   	**Description:** Update a production. 
+                     <br>Optionals: name.
+*   	**Permission:** Producer can update his production.
 
-<tr>
-  <td>
-  	PUT /api/v1/productions/:id
-  </td>
-  <td>
-  	Update a production. 
-        <br>Optionals: name
-  </td> 
-  <td>
-  	Producer can update his production
-  </td>
-</tr>
-
-<tr>
-  <td>
-  	DELETE /api/v1/productions/:id
-  </td>
-  <td>
-  	Delete a production.
-  </td> 
-  <td>
-  	Producer can delete his production
-  </td>
-</tr>
-
-</table>
+### `  	DELETE /api/v1/productions/:id`
+*   	**Description:** Delete a production.
+*   	**Permission:** Producer can delete his production.
