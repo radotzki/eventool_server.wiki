@@ -19,5 +19,5 @@
 * [Client Ticket](https://github.com/radotzki/eventool/wiki/API:-Client-Ticket)
 
 ## DB:
-* [Tables Descriptions] (https://github.com/radotzki/eventool/wiki/DB-Scema)
+* [Tables Descriptions] (https://github.com/radotzki/eventool/wiki/DB:-Tables)
 * [ERD] ()
