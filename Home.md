@@ -18,5 +18,6 @@
 * [Event Price](https://github.com/radotzki/eventool/wiki/API:-Event-Price)
 * [Client Ticket](https://github.com/radotzki/eventool/wiki/API:-Client-Ticket)
 
-## DB Tables:
-* [Tables] (https://github.com/radotzki/eventool/wiki/DB-Scema)
+## DB:
+* [Tables Descriptions] (https://github.com/radotzki/eventool/wiki/DB-Scema)
+* [ERD] ()
