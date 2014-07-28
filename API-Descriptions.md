@@ -1,9 +1,9 @@
 ## Resources:
 * [Production](https://github.com/radotzki/eventool/wiki/API:-Production)
-* User
-* Client
-* Event
-* Client Comment
-* Client Friendship
-* Event Price
-* Client Ticket
+* [User](https://github.com/radotzki/eventool/wiki/API:-User)
+* [Client](https://github.com/radotzki/eventool/wiki/API:-Client)
+* [Event](https://github.com/radotzki/eventool/wiki/API:-Event)
+* [Client Comment](https://github.com/radotzki/eventool/wiki/API:-Client-Comment)
+* [Client Friendship](https://github.com/radotzki/eventool/wiki/API:-Client-Friendship)
+* [Event Price](https://github.com/radotzki/eventool/wiki/API:-Event-Price)
+* [Client Ticket](https://github.com/radotzki/eventool/wiki/API:-Client-Ticket)
