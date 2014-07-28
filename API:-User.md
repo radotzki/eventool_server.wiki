@@ -4,7 +4,7 @@
 
 ### `  	POST   /api/v1/users`
 *   	**Description:** Create a new user.
-  	             <br>Requires: production_id, first_name, last_name, email, password, role. 
+  	             <br>Requires: production_id, first_name, last_name, email, password. 
               	     <br>Optionals: phone_number.
 *   	**Permission:** Guest.
 
