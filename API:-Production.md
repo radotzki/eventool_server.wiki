@@ -46,7 +46,8 @@
   	PUT /api/v1/productions/:id
   </td>
   <td>
-  	Update a production. Optionals: name
+  	Update a production. 
+        <br>Optionals: name
   </td> 
   <td>
   	Producer can update his production
