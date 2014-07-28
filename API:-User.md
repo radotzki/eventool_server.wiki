@@ -3,7 +3,7 @@
 *   	**Permission:** Producer, Promoter, Cashier (Production dependency).
 
 ### `  	POST   /api/v1/users`
-*   	**Description:** Create a new user under logged in user's production.
+*   	**Description:** Create a new user.
   	             <br>Requires: production_id, first_name, last_name, email, password, role. 
               	     <br>Optionals: phone_number.
 *   	**Permission:** Guest.
