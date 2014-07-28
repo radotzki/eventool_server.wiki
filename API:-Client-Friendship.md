@@ -1,12 +1,18 @@
-### `  	GET    /api/v1/clients/:client_id/friends`
+```  	
+GET    /api/v1/clients/:client_id/friends
+```
 *   	**Description:** Return client's friends.
 *   	**Permission:** Producer, Promoter (Production dependency).
 
-### `  	POST   /api/v1/clients/:client_id/friends`
+```  	
+POST   /api/v1/clients/:client_id/friends
+```
 *   	**Description:** Create a new frindships between two clients. 
                     <br> Requires: client_two_id.
 *   	**Permission:** Producer, Promoter (Production dependency).
 
-### `  	DELETE /api/v1/clients/:client_id/friends/:id`
+```  	
+DELETE /api/v1/clients/:client_id/friends/:id
+```
 *   	**Description:** Delete a friendship between two clients.
 *   	**Permission:** Producer, Promoter (Production dependency).
