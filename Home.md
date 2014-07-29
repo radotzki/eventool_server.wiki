@@ -26,9 +26,10 @@ Each production can have one or more producers.
 <br> Each client has profile page that contains relevant details about him like:
     1. Tickets and events history.
     2. His friends.
-    3. Basic info (phone number, birthdate..)
-* **Event:** 
-* **Ticket:**
+    3. Basic info (phone number, birthdate, gender, etc..)
+* **Event:** Event has datetime and name. When a producer create an event he need to also create prices for the event. 
+* **Ticket:** Ticket assign to client for each event and contains the price the client need to pay to the specific event and the producer who register that ticket. Promoter can add reason to a ticket - why he registered that ticket to a client.
+<br> Some promoters can register tickets to same client to same event. 
 
 
 ## API Descriptions:
