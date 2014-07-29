@@ -1,7 +1,8 @@
 ## Entities:
 * **Production:** We work with productions. One production means one costumer for us. 
 <br> Production has many users, clients and events. Each production is separated from other productions - a user from one production can not see other productions details.
-* **User:** Producer/Promoter/Cashier
+* **User:** Producer/Promoter/Cashier.
+<br> When a new user created he need to choose his production. His default role is cashier and his account locked. In order to unlock the account, the producer need to confirm the account.
 * **Producer:** The man who manage the production. It means that he is the boss of the promoters and cashiers.
 Each production can have one or more producers.
     1. Confirm new users and choose their role (kind of user).
@@ -16,7 +17,11 @@ Each production can have one or more producers.
     4. Connect to clients to be friends.
     5. Write comments on clients.
     6. See his productivity on past events.
-* **Cashier:** Her job is to 
+* **Cashier:** During the event cashiers welcome the attending clients and check if they have tickets. If client has no ticket he need to pay full price, as well the cashier add him to the repository.
+    1. Search tickets for clients.
+    2. Checkin client - mark as attended.
+    3. Add new clients. 
+    4. If client has some tickets (from different promoters), the cashier ask the client who registered ticket for him, and choose the right ticket.
 * **Client:**
 * **Event:**
 * **Ticket:**
