@@ -1,6 +1,6 @@
 ## Entities:
 * **Production:** We work with productions. One production means one costumer for us. 
-<br> Production has many users, clients and events. Each production is separated from other productions - a user from one production can not see other productions details.
+<br> Production has many users, clients and events. Each production is separated from the others - a user from one production can not see other productions details.
 * **User:** Producer/Promoter/Cashier.
 <br> When a new user created he need to choose his production. His default role is cashier and his account locked. In order to unlock the account, the producer need to confirm the account.
 * **Producer:** The man who manage the production. It means that he is the boss of the promoters and cashiers.
