@@ -9,7 +9,7 @@ POST /api/v1/productions
 ```
 *   	**Description:** Create a new production.
                     <br> Requires: name. 
-*   	**Permission:** Producer.
+*   	**Permission:** Guest.
 
 ```
 GET    /api/v1/productions/:id
