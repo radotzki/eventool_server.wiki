@@ -44,3 +44,10 @@ PUT    /api/v1/users/:id/unlock
 ```  	
 *   	**Description:** Unlock a user account.
 *   	**Permission:** Producer (Production dependency).
+
+```  	
+PUT    /api/v1/users/:id/change_role
+```  	
+*   	**Description:** Change user's role.
+                     <br>Requires: role.
+*   	**Permission:** Producer (Production dependency).
