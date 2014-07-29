@@ -32,3 +32,15 @@ DELETE /api/v1/users/:id
 ```
 *   	**Description:** Delete a user.
 *   	**Permission:** Producer (Production dependency).
+
+```  	
+GET    /api/v1/users/:id/tickets
+```  	
+*   	**Description:** Returns all tickets that the user registered.
+*   	**Permission:** Producer. Promoter can see only his tickets (Production dependency).
+
+```  	
+PUT    /api/v1/users/:id/unlock
+```  	
+*   	**Description:** Unlock a user account.
+*   	**Permission:** Producer (Production dependency).
