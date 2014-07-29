@@ -20,4 +20,4 @@
 
 ## DB:
 * [Tables Descriptions] (https://github.com/radotzki/eventool/wiki/DB:-Tables)
-* [ERD] ()
+* [ERD] (https://github.com/radotzki/eventool/wiki/DB:-ERD)
