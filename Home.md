@@ -22,8 +22,12 @@ Each production can have one or more producers.
     2. Checkin client - mark as attended.
     3. Add new clients. 
     4. If client has some tickets (from different promoters), the cashier ask the client who registered ticket for him, and choose the right ticket.
-* **Client:**
-* **Event:**
+* **Client:** Client is a human that has potential to come to events. User can search clients by name or phone number. 
+<br> Each client has profile page that contains relevant details about him like:
+    1. Tickets and events history.
+    2. His friends.
+    3. Basic info (phone number, birthdate..)
+* **Event:** 
 * **Ticket:**
 
 
