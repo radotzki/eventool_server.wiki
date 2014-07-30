@@ -1,12 +1,12 @@
 ```  	
-GET    /api/v1/users
+GET    http://eventool.herokuapp.com/api/v1/users
 ```
 *   	**Description:** Return all users from logged in user's production.
 *   	**Permission:** Producer, Promoter, Cashier (Production dependency).
 
 
 ```  	
-POST   /api/v1/users
+POST   http://eventool.herokuapp.com/api/v1/users
 ```
 *   	**Description:** Create a new user.
   	             <br>Requires: production_id, first_name, last_name, email, password. 
@@ -14,13 +14,13 @@ POST   /api/v1/users
 *   	**Permission:** Guest.
 
 ```  	
-GET    /api/v1/users/:id
+GET    http://eventool.herokuapp.com/api/v1/users/:id
 ```
 *   	**Description:** Returns a specific user.
 *   	**Permission:** Producer, Promoter, Cashier (Production dependency).
 
 ```  	
-PUT    /api/v1/users/:id
+PUT    http://eventool.herokuapp.com/api/v1/users/:id
 ```
 *   	**Description:** Update a user. 
                      <br>Optionals: first_name, last_name, email, password, phone_number.
@@ -28,25 +28,25 @@ PUT    /api/v1/users/:id
                     <br>Promoter and Cashier can only update themself.
 
 ```  	
-DELETE /api/v1/users/:id
+DELETE http://eventool.herokuapp.com/api/v1/users/:id
 ```
 *   	**Description:** Delete a user.
 *   	**Permission:** Producer (Production dependency).
 
 ```  	
-GET    /api/v1/users/:id/tickets
+GET    http://eventool.herokuapp.com/api/v1/users/:id/tickets
 ```  	
 *   	**Description:** Returns all tickets that the user registered.
 *   	**Permission:** Producer. Promoter can see only his tickets (Production dependency).
 
 ```  	
-PUT    /api/v1/users/:id/unlock
+PUT    http://eventool.herokuapp.com/api/v1/users/:id/unlock
 ```  	
 *   	**Description:** Unlock a user account.
 *   	**Permission:** Producer (Production dependency).
 
 ```  	
-PUT    /api/v1/users/:id/change_role
+PUT    http://eventool.herokuapp.com/api/v1/users/:id/change_role
 ```  	
 *   	**Description:** Change user's role.
                      <br>Requires: role.
