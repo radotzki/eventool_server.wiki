@@ -45,3 +45,10 @@ Each production can have one or more producers.
 ## DB:
 * [Tables Descriptions] (https://github.com/radotzki/eventool/wiki/DB:-Tables)
 * [ERD] (https://github.com/radotzki/eventool/wiki/DB:-ERD)
+
+## Environments:
+There are 3 different environments: 
+* Production - http://eventool.herokuapp.com
+* Development - http://eventool-dev.herokuapp.com
+* Test - http://eventool-test.herokuapp.com 
+<br>In this environment the db must stay static. If you want to change something in the db please open an issue, do not change by yourself! 
