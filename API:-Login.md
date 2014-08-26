@@ -6,7 +6,7 @@ POST   http://eventool.herokuapp.com/api/v1/login
 *   	**Permission:** Guest.
 
 ```
-GET    /api/v1/current_user
+GET    http://eventool.herokuapp.com/api/v1/current_user
 ```
 *   	**Description:** Returns current user. 
 *   	**Permission:** Producer, Promoter, Cashier.
