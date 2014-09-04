@@ -46,6 +46,12 @@ PUT    http://eventool.herokuapp.com/api/v1/users/:id/unlock
 *   	**Permission:** Producer (Production dependency).
 
 ```  	
+PUT    http://eventool.herokuapp.com/api/v1/users/:id/lock
+```  	
+*   	**Description:** Lock a user account.
+*   	**Permission:** Producer (Production dependency).
+
+```  	
 PUT    http://eventool.herokuapp.com/api/v1/users/:id/change_role
 ```  	
 *   	**Description:** Change user's role.
