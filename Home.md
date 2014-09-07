@@ -53,3 +53,8 @@ There are 3 different environments:
 * Development - http://eventool-dev.herokuapp.com
 * Test - http://eventool-test.herokuapp.com 
 <br>In this environment the db must stay static. If you want to change something in the db please open an issue, do not change by yourself! 
+
+## Cascade Policy:
+When delete a client all tickets will be deleted.
+When delete an event all tickets will be deleted.
+When delete an event price all tickets with that price will be deleted.
