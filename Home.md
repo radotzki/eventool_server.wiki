@@ -49,8 +49,8 @@ Each production can have one or more producers.
 
 ## Environments:
 There are 3 different environments: 
-* Production - http://eventool.herokuapp.com
-* Development - http://eventool-dev.herokuapp.com
+* Production - http://amitay.cloudapp.net
+* Development - http://amitay.cloudapp.net:3000
 * Test - http://eventool-test.herokuapp.com 
 <br>In this environment the db must stay static. If you want to change something in the db please open an issue, do not change by yourself! 
 
