@@ -35,7 +35,7 @@ DELETE http://eventool.herokuapp.com/api/v1/clients/:client_id/tickets/:id
 PUT    http://eventool.herokuapp.com/api/v1/clients/:client_id/tickets/:id/checkin
 ```
 *   	**Description:** Checkin a client to an event. (Mark client as arrived)
-*   	**Permission:** Producer, Promoter, Cashier (Production dependency).
+*   	**Permission:** Producer, Cashier (Production dependency).
 
 ```  	
 PUT    http://eventool.herokuapp.com/api/v1/clients/:client_id/tickets/:id/change_price
