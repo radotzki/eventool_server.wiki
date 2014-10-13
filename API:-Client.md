@@ -37,3 +37,10 @@ GET    http://eventool.herokuapp.com/api/v1/clients/search
 *   	**Description:** Search a client by name or phone number.
                     <br> Requires: search_param. 
 *   	**Permission:** Producer, Promoter, Cashier (Production dependency).
+
+```
+GET    /api/v1/clients/:id/in_event/:event_id
+```
+*   	**Description:** Return true if client is checked in to event.
+                    <br> Requires: event_id. 
+*   	**Permission:** Producer, Promoter, Cashier (Production dependency).
