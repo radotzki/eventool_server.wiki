@@ -42,3 +42,9 @@ PUT    http://eventool.herokuapp.com/api/v1/clients/:client_id/tickets/:id/chang
 ```
 *   	**Description:** Change price for ticket (update)
 *   	**Permission:** Producer. Promoter only his tickets. 
+
+```
+GET    /api/v1/clients/:client_id/tickets/current_event
+```
+*   	**Description:** Get all ticket for a client for event that occur in the range of 10 hours from current time (-10 < now < +10).
+*   	**Permission:** Producer, Promoter, Cashier (Production dependency).
