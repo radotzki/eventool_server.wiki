@@ -35,3 +35,9 @@ GET    http://eventool.herokuapp.com/api/v1/events/:id/tickets
 ```
 *   	**Description:** Returns all tickets for specific event. 
 *   	**Permission:** Producer, Promoter, Cashier (Production dependency).
+
+```  	
+GET    /api/v1/events/upcoming
+```
+*   	**Description:** Returns all upcoming events with prices 
+*   	**Permission:** Producer, Promoter (Production dependency).
